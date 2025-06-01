@@ -1,64 +1,86 @@
-Databanken
+**Databanken**
 
-
-MongoDB
+**MongoDB**
 
 MongoDB is een soort database om data in op te slagen.
+
 Maar in plaats van data op te slagen in tabellen en rijen met gebruik van sql, doet deze database het met JSON documenten.
 
-Voordelen
-- Flexibele datamodellen
-- schaalbaarheid  
-- Geschikt voor ongestructureerde data 
-- Hoge prestaties
-- Eenvoudige integratie
+**Voordelen**
 
+\- Flexibele datamodellen
 
+\- schaalbaarheid
 
+\- Geschikt voor ongestructureerde data
 
+\- Hoge prestaties
 
+\- Eenvoudige integratie
 
+**Via DockerCompose een MongoDB opzetten**
 
+Zet de volgende code in vs code en run daarna het via de terminal door dit in te voeren: **docker compose up -d**
 
-
-
-
-
-
-
-Via DockerCompose een MongoDB opzetten
-Zet de volgende code in vs code en run daarna het via de terminal door dit in te voeren: docker compose up -d
-https://collabnix.com/how-to-run-mongodb-with-docker-and-docker-compose-a-step-by-step-guide/
+<https://collabnix.com/how-to-run-mongodb-with-docker-and-docker-compose-a-step-by-step-guide/>
 
 version: '3.8'
+
 services:
-  mongo:
-    image: mongo:8.0
-    container_name: mongodb
-    restart: always
-    ports:
-      - "27017:27017"
-    environment:
-      MONGO_INITDB_ROOT_USERNAME: admin
-      MONGO_INITDB_ROOT_PASSWORD: admin123
-    volumes:
-      - mongo-data:/data/db
-      - mongo-config:/data/configdb
-  mongo-express:
-    image: mongo-express:latest
-    container_name: mongo-express
-    restart: always
-    ports:
-      - "8081:8081"
-    environment:
-      ME_CONFIG_MONGODB_ADMINUSERNAME: root
-      ME_CONFIG_MONGODB_ADMINPASSWORD: password
-      ME_CONFIG_MONGODB_SERVER: mongo
+
+&nbsp; mongo:
+
+&nbsp;   image: mongo:8.0
+
+&nbsp;   container_name: mongodb
+
+&nbsp;   restart: always
+
+&nbsp;   ports:
+
+&nbsp;     - "27017:27017"
+
+&nbsp;   environment:
+
+&nbsp;     MONGO_INITDB_ROOT_USERNAME: admin
+
+&nbsp;     MONGO_INITDB_ROOT_PASSWORD: admin123
+
+&nbsp;   volumes:
+
+&nbsp;     - mongo-data:/data/db
+
+&nbsp;     - mongo-config:/data/configdb
+
+&nbsp; mongo-express:
+
+&nbsp;   image: mongo-express:latest
+
+&nbsp;   container_name: mongo-express
+
+&nbsp;   restart: always
+
+&nbsp;   ports:
+
+&nbsp;     - "8081:8081"
+
+&nbsp;   environment:
+
+&nbsp;     ME_CONFIG_MONGODB_ADMINUSERNAME: root
+
+&nbsp;     ME_CONFIG_MONGODB_ADMINPASSWORD: password
+
+&nbsp;     ME_CONFIG_MONGODB_SERVER: mongo
+
 volumes:
-  mongo-data:
-    driver: local
-  mongo-config:
-    driver: local
+
+&nbsp; mongo-data:
+
+&nbsp;   driver: local
+
+&nbsp; mongo-config:
+
+&nbsp;   driver: local
 
  
 
