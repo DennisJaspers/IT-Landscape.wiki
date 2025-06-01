@@ -1,16 +1,20 @@
-CMS: WordPress
+**CMS: WordPress**
 
-Inleiding
-Ik heb wat zitten zoeken wat het beste zou zijn om als beginner te gebruiken, en zo ben ik uitgekomen op WorPress. Het is minder geschikt bijvoorbeeld dan Drupal maar wel meer beginner vriendelijk.
+**Inleiding**
 
-Achterliggende programmeertaal
-WordPress is gebouwd met PHP een servergebaseerde programmeertaal.. Het draait meestal op een MySQL databank en gebruikt HTML, CSS en JavaScript voor de frontend.
+Ik heb wat zitten zoeken wat het beste zou zijn om als beginner te gebruiken, en zo ben ik uitgekomen op WorPress. Het is minder geschikt bijvoorbeeld dan Drupal maar wel meer **beginner vriendelijk**.
 
-Thema’s en Plugins
-•	Thema’s bepalen het uiterlijk van je website. Je kan kiezen uit duizenden gratis en premium thema’s.
-•	Plugins breiden de functionaliteit van WordPress uit, bijvoorbeeld SEO-tools, contactformulieren of beveiliging.
+**Achterliggende programmeertaal**
 
-Een populaire site dat gebruikt maakt van WordPress is disney.com
+WordPress is gebouwd met **PHP** een **servergebaseerde programmeertaal**.. Het draait meestal op een **MySQL** databank en gebruikt **HTML, CSS en JavaScript** voor de frontend.
+
+**Thema’s en Plugins**
+
+- **Thema’s** bepalen het uiterlijk van je website. Je kan kiezen uit duizenden gratis en premium thema’s.
+- **Plugins** breiden de functionaliteit van WordPress uit, bijvoorbeeld SEO-tools, contactformulieren of beveiliging.
+
+Een populaire site dat gebruikt maakt van WordPress is **disney.com**
+
 
 
 
