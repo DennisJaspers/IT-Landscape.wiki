@@ -1,5 +1,3 @@
-# Documentatie IT-Landscape
-
 ## Hoofdstuk 3: Docker
 
 Docker is een open-source platform waarmee ontwikkelaars applicaties kunnen bouwen, verzenden en uitvoeren in containers.
