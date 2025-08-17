@@ -22,5 +22,4 @@ Start door een van de onderwerpen te kiezen in de zijbalk of hieronder:
 - [CMS](CMS)  
 - [Databanken](Databanken)  
 - [CI/CD](CI-CD)  
-![beglische vlag](https://github.com/user-attachments/assets/1f03ce78-41a4-43f1-872d-17846a16516a)
 
