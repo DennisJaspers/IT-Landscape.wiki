@@ -1,46 +1,26 @@
-**CMS: WordPress**
+# CMS: WordPress
 
-**Inleiding**
+## Inleiding
+Als beginner was ik op zoek naar een gebruiksvriendelijk CMS en kwam ik uit bij **WordPress**.  
+Het is minder geschikt voor complexe projecten vergeleken met bijvoorbeeld Drupal, maar wel veel toegankelijker voor beginners.
 
-Ik heb wat zitten zoeken wat het beste zou zijn om als beginner te gebruiken, en zo ben ik uitgekomen op WorPress. Het is minder geschikt bijvoorbeeld dan Drupal maar wel meer **beginner vriendelijk**.
+## Achterliggende programmeertaal
+WordPress is gebouwd met **PHP**, een servergebaseerde programmeertaal.  
+Het draait meestal op een **MySQL**-database en maakt gebruik van **HTML**, **CSS** en **JavaScript** voor de frontend.
 
-**Achterliggende programmeertaal**
+## Thema’s en Plugins
+- **Thema’s** bepalen het uiterlijk van je website. Je kunt kiezen uit duizenden gratis en premium thema’s.  
+- **Plugins** breiden de functionaliteit van WordPress uit, zoals SEO-tools, contactformulieren of beveiliging.
 
-WordPress is gebouwd met **PHP** een **servergebaseerde programmeertaal**.. Het draait meestal op een **MySQL** databank en gebruikt **HTML, CSS en JavaScript** voor de frontend.
+Een populaire website die gebruikmaakt van WordPress is [Disney](https://www.disney.com).
 
-**Thema’s en Plugins**
+## CV Site maken
+Voor extra hulp kun je kijken op [WordPress.com](https://wordpress.com/nl/).  
 
-- **Thema’s** bepalen het uiterlijk van je website. Je kan kiezen uit duizenden gratis en premium thema’s.
-- **Plugins** breiden de functionaliteit van WordPress uit, bijvoorbeeld SEO-tools, contactformulieren of beveiliging.
+Enkele handige links:
+- Code repository: [GitHub - docker-locker-dev](https://github.com/mattmajestic/docker-locker-dev)  
+- Site maken met WordPress: [YouTube Tutorial](https://www.youtube.com/watch?v=Dh_9MHGALDs)  
+- Extra tutorial: [YouTube Tutorial](https://www.youtube.com/watch?v=zd5_MN-6kqs)  
 
-Een populaire site dat gebruikt maakt van WordPress is **disney.com**
-
-
-
-
- 
-
- 
-CV Site maken
-
- 
- 
- 
-
-Voor extra hulp
-https://wordpress.com/nl/ 
-Link hieronder voor code
-https://github.com/mattmajestic/docker-locker-dev
-site maken met wordpress
-https://www.youtube.com/watch?v=Dh_9MHGALDs
-tutorial
-https://www.youtube.com/watch?v=zd5_MN-6kqs
-
-
-
-
-Resultaat 
-
- 
- 
- 
+## Resultaat
+Hier kun je later screenshots of voorbeelden van je gemaakte site toevoegen.
