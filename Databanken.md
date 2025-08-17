@@ -78,11 +78,19 @@ volumes:
 
  ```
 
+<img width="605" height="299" alt="Databanken" src="https://github.com/user-attachments/assets/fce864f7-9ef3-4cc3-b5f3-6eda3f8a6b99" />
+<img width="605" height="692" alt="CMS9" src="https://github.com/user-attachments/assets/03207a49-3089-46b3-89a6-d795c806db48" />
+
+<img width="605" height="98" alt="Databanken2" src="https://github.com/user-attachments/assets/246a7e24-9e30-4fff-96ed-b7a653fafec4" />
+
 Ga dan naar http://localhost:8081/ en vul je gebruikersnaam en passwoord in
 Nu ben je op de Mongo Expresss webinterface
 Hier zie je een overzicht van je databases 
 
  
+<img width="594" height="523" alt="Databanken3" src="https://github.com/user-attachments/assets/b9052c26-ec19-49e0-962a-db5aa476a744" />
+<img width="605" height="299" alt="Databanken" src="https://github.com/user-attachments/assets/3ce58320-c799-49c8-ac1a-9a6459ac5600" />
+
 
 ### Handige commando’s
 
@@ -96,3 +104,21 @@ Hier zie je een overzicht van je databases
 | Docker volumes tonen                 | `docker volume ls` |
 
  
+<img width="605" height="87" alt="Databanken4" src="https://github.com/user-attachments/assets/75c9cf4f-5c7b-44d3-b34b-285f01e6aa81" />
+
+<img width="605" height="283" alt="Databanken5" src="https://github.com/user-attachments/assets/f8755ef2-ed80-4f95-9ad8-ea826a4967e8" />
+
+<img width="605" height="348" alt="Databanken6" src="https://github.com/user-attachments/assets/a3353c7a-9d1a-4463-9269-a300ef825292" />
+
+<img width="605" height="245" alt="Databanken7" src="https://github.com/user-attachments/assets/48344c4a-cc90-41fc-b5d0-260b5b14d204" />
+
+<img width="605" height="148" alt="Databanken8" src="https://github.com/user-attachments/assets/8eef6702-badf-4179-bacf-f7a326112e8a" />
+
+<img width="605" height="89" alt="Databanken9" src="https://github.com/user-attachments/assets/7548c415-972e-48a8-ac62-a03160fe65b3" />
+
+
+
+
+
+
+
