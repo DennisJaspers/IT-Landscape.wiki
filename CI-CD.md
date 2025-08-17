@@ -1,7 +1,7 @@
 # CI/CD Documentatie
 
 ## Wat is CI/CD?
-CI/CD staat voor **Continuous Integration / Continuous Deployment**. Het betekent dat het bouwen en uitrollen van software automatisch gebeurt.
+Het bouwen en uitrollen van software automatisch gebeurt.
 
 ### Uitleg:
 - **Continuous Integration (CI):** Elke verandering in de code wordt automatisch getest en samengevoegd.
