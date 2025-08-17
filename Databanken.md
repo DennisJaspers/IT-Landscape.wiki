@@ -1,26 +1,22 @@
-**Databanken**
+# Databanken
 
-**MongoDB**
+## MongoDB
+**MongoDB** is een type database om data op te slaan.  
+In plaats van data in tabellen en rijen met SQL op te slaan, gebruikt MongoDB **JSON-documenten**.
 
-MongoDB is een soort database om data in op te slagen.
+### Voordelen
+- Flexibele datamodellen  
+- Schaalbaarheid  
+- Geschikt voor ongestructureerde data  
+- Hoge prestaties  
+- Eenvoudige integratie  
 
-Maar in plaats van data op te slagen in tabellen en rijen met gebruik van sql, doet deze database het met JSON documenten.
+## MongoDB opzetten met Docker Compose
+Zet de volgende code in **VS Code** en run het via de terminal met:
 
-**Voordelen**
+```bash
+docker compose up -d
 
-\- Flexibele datamodellen
-
-\- schaalbaarheid
-
-\- Geschikt voor ongestructureerde data
-
-\- Hoge prestaties
-
-\- Eenvoudige integratie
-
-**Via DockerCompose een MongoDB opzetten**
-
-Zet de volgende code in vs code en run daarna het via de terminal door dit in te voeren: **docker compose up -d**
 
 <https://collabnix.com/how-to-run-mongodb-with-docker-and-docker-compose-a-step-by-step-guide/>
 
