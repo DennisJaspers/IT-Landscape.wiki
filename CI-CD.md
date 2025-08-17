@@ -1,5 +1,3 @@
-# CI/CD Documentatie
-
 ## Wat is CI/CD?
 Het bouwen en uitrollen van software automatisch gebeurt.
 
