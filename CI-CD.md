@@ -35,15 +35,15 @@ EXPOSE 3000
 CMD ["npm", "start"]
 
 
-Workflow toevoegen
-Stappen:
+## Workflow toevoegen
+### Stappen:
 
-Ga in je repo naar Add file → Create new file.
+1. Ga in je repo naar Add file → Create new file.
 
-Vul als bestandsnaam in: .github/workflows/docker-image.yml.
+2. Vul als bestandsnaam in: .github/workflows/docker-image.yml.
 
-Plak de onderstaande workflow erin en commit:
-name: Publish Docker image
+3. Plak de onderstaande workflow erin en commit:
+```name: Publish Docker image
 
 on:
   push:
