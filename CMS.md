@@ -14,7 +14,20 @@ Het draait meestal op een **MySQL**-database en maakt gebruik van **HTML**, **CS
 
 Een populaire website die gebruikmaakt van WordPress is [Disney](https://www.disney.com).
 
+<img width="605" height="264" alt="CMS" src="https://github.com/user-attachments/assets/042525d5-5fc5-4ab2-9a91-e6f33fab144f" />
+---
+<img width="476" height="299" alt="CMS2" src="https://github.com/user-attachments/assets/404b7255-e74e-4e04-8537-5411081435dd" />
+---
+
 ## CV Site maken
+<img width="311" height="279" alt="CMS3" src="https://github.com/user-attachments/assets/b63a3274-0845-45fd-ab06-b6da3d430654" />
+
+<img width="314" height="213" alt="CMS4" src="https://github.com/user-attachments/assets/46ceefcd-2a53-4417-814b-0b81cbf29627" />
+
+<img width="311" height="258" alt="CMS5" src="https://github.com/user-attachments/assets/fd713f42-5120-4c91-bcfd-3948a97de753" />
+
+---
+
 Voor extra hulp kun je kijken op [WordPress.com](https://wordpress.com/nl/).  
 
 Enkele handige links:
@@ -23,4 +36,14 @@ Enkele handige links:
 - Extra tutorial: [YouTube Tutorial](https://www.youtube.com/watch?v=zd5_MN-6kqs)  
 
 ## Resultaat
-Hier kun je later screenshots of voorbeelden van je gemaakte site toevoegen.
+
+<img width="605" height="611" alt="CMS6" src="https://github.com/user-attachments/assets/837d7a64-b40d-4a6d-a6cb-72c191c83330" />
+
+<img width="605" height="699" alt="CMS7" src="https://github.com/user-attachments/assets/624955b4-ba5d-40c9-97b8-3b763652aded" />
+
+<img width="605" height="594" alt="CMS8" src="https://github.com/user-attachments/assets/0789245b-2a69-44d6-be52-b9e808cc52ae" />
+
+<img width="605" height="692" alt="CMS9" src="https://github.com/user-attachments/assets/1230ee84-15b0-4c53-88ac-36eba93afd0c" />
+
+
+
