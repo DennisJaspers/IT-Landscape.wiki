@@ -1,5 +1,3 @@
-# Databanken
-
 ## MongoDB
 **MongoDB** is een type database om data op te slaan.  
 In plaats van data in tabellen en rijen met SQL op te slaan, gebruikt MongoDB **JSON-documenten**.
