@@ -86,38 +86,15 @@ Hier zie je een overzicht van je databases
 
  
 
-Containers oplijsten
- 
+### Handige commando’s
 
+| Actie                               | Commando / Instructie |
+|------------------------------------|---------------------|
+| Containers oplijsten                 | `docker ps` |
+| Logs van MongoDB bekijken            | `docker logs mongodb` |
+| Mongo shell openen                   | `docker exec -it mongodb mongosh -u root -p password` |
+| Testcommando’s in Mongo shell        | `show dbs`<br>`db.testCollection.insertOne({ naam: "Test", status: "ok" })`<br>`db.testCollection.find()` |
+| Back-up maken (komt in de container)| `docker exec -it mongodb mongodump -u root -p password --out /data/db/backup` |
+| Docker volumes tonen                 | `docker volume ls` |
 
-
-
-
-
-Logs van MongoDB bekijken
- 
-
-
-
-
-
-
-
-Mongo shell openen
-docker exec -it mongodb mongosh -u root -p password
- 
-test commando’s
-show dbs
-db.testCollection.insertOne({ naam: "Test", status: "ok" })
-db.testCollection.find()
-
- 
-
-Back-up maken
-Deze komt in de container te staan
-docker exec -it mongodb mongodump -u root -p password --out /data/db/backup
- 
-
-Docker volumes tonen
-docker volume ls
  
