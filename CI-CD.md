@@ -51,6 +51,22 @@ app.listen(port, () => {
   console.log(`App listening at http://localhost:${port}`);
 });
 ```
+Maak een bestand package.json
+Zet de volgende inhoud in package.json:
+
+```json
+{
+  "name": "docker-github-actions-example",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+```
 
 ## Workflow toevoegen
 
