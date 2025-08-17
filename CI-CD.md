@@ -33,3 +33,53 @@ RUN npm install --only=production
 COPY . .
 EXPOSE 3000
 CMD ["npm", "start"]
+
+
+Workflow toevoegen
+Stappen:
+
+Ga in je repo naar Add file → Create new file.
+
+Vul als bestandsnaam in: .github/workflows/docker-image.yml.
+
+Plak de onderstaande workflow erin en commit:
+name: Publish Docker image
+
+on:
+  push:
+    branches: ["main"]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+      packages: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Debug — list files
+        run: ls -R
+
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v2
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build Docker image
+        run: |
+          IMAGE_ID=ghcr.io/${{ github.repository_owner }}/it-landscape
+          IMAGE_ID=$(echo $IMAGE_ID | tr '[:upper:]' '[:lower:]')
+          docker build ./ci-cd --tag $IMAGE_ID:latest
+          docker build -f ./ci-cd/Dockerfile ./ci-cd --tag $IMAGE_ID:latest
+
+      - name: Push Docker image
+        run: |
+          IMAGE_ID=ghcr.io/${{ github.repository_owner }}/it-landscape
+          IMAGE_ID=$(echo $IMAGE_ID | tr '[:upper:]' '[:lower:]')
+          docker push $IMAGE_ID:latest
