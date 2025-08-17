@@ -1,21 +1,31 @@
+# CI/CD Documentatie
 
-Wat is CI/CD?
-Het bouwen en uitrollen van software automatisch gebeurt.
-•	Continuous Integration (CI): elke verandering in de code wordt automatisch getest en samengevoegd
-•	Continuous Deployment (CD): de software wordt automatisch naar de server of omgeving gestuurd zodra alles werkt
-Kortom: je hoeft het niet handmatig te doen, het gebeurt vanzelf en sneller
+## Wat is CI/CD?
+CI/CD staat voor **Continuous Integration / Continuous Deployment**. Het betekent dat het bouwen en uitrollen van software automatisch gebeurt.
 
-Voordelen van CI/CD:
-•	Snellere feedback: Fouten in code worden vroeg gedetecteerd
-•	Automatisering: Build, test en deployment worden automatisch uitgevoerd
-•	Consistente builds: Elke keer hetzelfde proces, minder menselijke fouten
+### Uitleg:
+- **Continuous Integration (CI):** Elke verandering in de code wordt automatisch getest en samengevoegd.
+- **Continuous Deployment (CD):** De software wordt automatisch naar de server of omgeving gestuurd zodra alles werkt.
 
-Docker Image bouwen via CI/CD
+Kortom: je hoeft het niet handmatig te doen, het gebeurt vanzelf en sneller.
 
--	Klik in je repository op Add file → Create new file.
--	Maak een map ci-cd/ door een nieuwe file te maken zoals ci-cd/Dockerfile.
--	Voeg hierin het volgende inhoud toe:
+---
 
+## Voordelen van CI/CD
+- **Snellere feedback:** Fouten in code worden vroeg gedetecteerd.  
+- **Automatisering:** Build, test en deployment worden automatisch uitgevoerd.  
+- **Consistente builds:** Elke keer hetzelfde proces, minder menselijke fouten.
+
+---
+
+## Docker Image bouwen via CI/CD
+
+### Stappen:
+1. Klik in je repository op **Add file → Create new file**.
+2. Maak een map `ci-cd/` door een nieuwe file te maken zoals `ci-cd/Dockerfile`.
+3. Voeg de volgende inhoud toe aan `Dockerfile`:
+
+```dockerfile
 FROM node:18-alpine
 WORKDIR /app
 COPY package*.json ./
@@ -23,52 +33,3 @@ RUN npm install --only=production
 COPY . .
 EXPOSE 3000
 CMD ["npm", "start"]
-
-
- 
- 
-
-
-
-Workflow toevoegen
-1.	In je repo: Add file → Create new file
-2.	Vul in als bestandsnaam: .github/workflows/docker-image.yml
-3.	Plak onderstaande erin en commit:
-
-name: Publish Docker image
-on:
-  push:
-    branches: ["main"]
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-
-    permissions:
-      contents: read
-      packages: write
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-      - name: Debug — list files
-        run: ls -R
-
-      - name: Log in to GitHub Container Registry
-        uses: docker/login-action@v2
-        with:
-          registry: ghcr.io
-          username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Build Docker image
-        run: |
-          IMAGE_ID=ghcr.io/${{ github.repository_owner }}/it-landscape
-          IMAGE_ID=$(echo $IMAGE_ID | tr '[:upper:]' '[:lower:]')
-          docker build ./ci-cd --tag $IMAGE_ID:latest
-          docker build -f ./ci-cd/Dockerfile ./ci-cd --tag $IMAGE_ID:latest
-
-      - name: Push Docker image
-        run: |
-          IMAGE_ID=ghcr.io/${{ github.repository_owner }}/it-landscape
-          IMAGE_ID=$(echo $IMAGE_ID | tr '[:upper:]' '[:lower:]')
-docker push $IMAGE_ID:latest
