@@ -14,6 +14,7 @@ Het draait meestal op een **MySQL**-database en maakt gebruik van **HTML**, **CS
 
 Een populaire website die gebruikmaakt van WordPress is [Disney](https://www.disney.com).
 
+---
 <img width="605" height="264" alt="CMS" src="https://github.com/user-attachments/assets/042525d5-5fc5-4ab2-9a91-e6f33fab144f" />
 ---
 <img width="476" height="299" alt="CMS2" src="https://github.com/user-attachments/assets/404b7255-e74e-4e04-8537-5411081435dd" />
