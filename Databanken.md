@@ -78,9 +78,7 @@ volumes:
 
 &nbsp;   driver: local
 
- 
-
- 
+ ```
 
 Ga dan naar http://localhost:8081/ en vul je gebruikersnaam en passwoord in
 Nu ben je op de Mongo Expresss webinterface
