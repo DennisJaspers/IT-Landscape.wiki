@@ -35,7 +35,22 @@ EXPOSE 3000
 CMD ["npm", "start"]
 ```
 
-<!-- Let op: de drie backticks sluiten het codeblok! -->
+Maak een bestand app.js
+Zet de volgende inhoud in app.js:
+
+```javascript
+const express = require('express'); 
+const app = express();
+const port = process.env.PORT || 3000;
+
+app.get('/', (_, res) => {
+  res.send('Hello from Docker + GitHub Actions CI/CD!');
+});
+
+app.listen(port, () => {
+  console.log(`App listening at http://localhost:${port}`);
+});
+```
 
 ## Workflow toevoegen
 
@@ -46,7 +61,7 @@ CMD ["npm", "start"]
 2. Vul als bestandsnaam in:  
    `.github/workflows/docker-image.yml`.
 
-3. Plak de onderstaande workflow erin en commit:
+3. Zet de onderstaande workflow erin en commit:
 
 ```yaml
 name: Publish Docker image
