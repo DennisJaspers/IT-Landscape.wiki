@@ -18,9 +18,9 @@ Docker is een open-source platform waarmee ontwikkelaars applicaties kunnen bouw
 - Open het gedownloade `.exe`-bestand
 - Klik op *Next*
 - Open Docker Desktop
-- Sig
+- Sign in met je account of maak een account aan
 <img width="706" height="389" alt="Docker" src="https://github.com/user-attachments/assets/ebcc5261-4256-4de7-b1fd-7606d04198f5" />
-n in met je account of maak een account aan
+<img width="708" height="389" alt="Docker2" src="https://github.com/user-attachments/assets/14426acc-3f47-4f3e-86d5-c5f39bfab0fc" />
 
 ---
 
@@ -43,6 +43,8 @@ Een image bevat alles wat nodig is om een app te draaien:
 
 > Het is als een huis dat af is, maar waar nog niemand in woont.
 
+<img width="605" height="260" alt="Docker3" src="https://github.com/user-attachments/assets/b86d5898-cf32-4d1b-af76-bdf773b87500" />
+
 ---
 
 ### Wat is een container?
@@ -50,6 +52,8 @@ Een image bevat alles wat nodig is om een app te draaien:
 Een container draait je applicatie consistent in elke omgeving (lokaal, test, productie).
 
 > Nu wordt er in het huis geleefd: het is actief.
+
+<img width="919" height="516" alt="Docker4" src="https://github.com/user-attachments/assets/fc75231d-d7f4-43a0-b0c8-a9a254ff91dd" />
 
 ---
 
@@ -71,6 +75,9 @@ Een container draait je applicatie consistent in elke omgeving (lokaal, test, pr
 
 5. Voilà, je eigen container is gemaakt en runt 🎉
 
+<img width="293" height="288" alt="Docker5" src="https://github.com/user-attachments/assets/d1a71fbf-0d4b-44db-9cc1-f539bf7a12ab" />
+<img width="1241" height="648" alt="Docker6" src="https://github.com/user-attachments/assets/54cac644-b202-471e-a8b5-e8e1401dfd55" />
+
 ---
 
 ### Wat is Docker Compose?
@@ -89,6 +96,8 @@ Docker Compose is een tool om meerdere containers tegelijk te draaien.
 | `docker info`               | Toont info over containers, images, etc.   |
 | `docker stop mijn-container`| Stopt een container                        |
 | `docker rm mijn-container`  | Verwijdert een container                   |
+
+<img width="605" height="217" alt="Docker7" src="https://github.com/user-attachments/assets/cede262d-272d-4d4d-847d-64a14d4aabd1" />
 
 ---
 
