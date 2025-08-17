@@ -34,7 +34,7 @@ COPY . .
 EXPOSE 3000
 CMD ["npm", "start"]
 
----
+<!-- Let op: de drie backticks sluiten het codeblok! -->
 
 ## Workflow toevoegen
 
