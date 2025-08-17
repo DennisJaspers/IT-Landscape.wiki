@@ -105,27 +105,27 @@ Hier zie je een overzicht van je databases
 | Docker volumes tonen                 | `docker volume ls` |
 
  
-###Containers oplijsten  
+###Containers oplijsten.  
 
 <img width="605" height="87" alt="Databanken4" src="https://github.com/user-attachments/assets/75c9cf4f-5c7b-44d3-b34b-285f01e6aa81" />
 
-###Logs van MongoDB bekijken 
+###Logs van MongoDB bekijken.
 
 <img width="605" height="283" alt="Databanken5" src="https://github.com/user-attachments/assets/f8755ef2-ed80-4f95-9ad8-ea826a4967e8" />
 
-###Mongo shell openen 
+###Mongo shell openen. 
 
 <img width="605" height="348" alt="Databanken6" src="https://github.com/user-attachments/assets/a3353c7a-9d1a-4463-9269-a300ef825292" />
 
-###Testcommando’s in Mongo shell
+###Testcommando’s in Mongo shell.
 
 <img width="605" height="245" alt="Databanken7" src="https://github.com/user-attachments/assets/48344c4a-cc90-41fc-b5d0-260b5b14d204" />
 
-###Back-up maken (komt in de container)
+###Back-up maken (komt in de container).
 
 <img width="605" height="148" alt="Databanken8" src="https://github.com/user-attachments/assets/8eef6702-badf-4179-bacf-f7a326112e8a" />
 
-###Docker volumes tonen
+###Docker volumes tonen.
 
 <img width="605" height="89" alt="Databanken9" src="https://github.com/user-attachments/assets/7548c415-972e-48a8-ac62-a03160fe65b3" />
 
