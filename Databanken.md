@@ -82,15 +82,15 @@ volumes:
 
 <img width="605" height="98" alt="Databanken2" src="https://github.com/user-attachments/assets/37fd2dfe-a0c6-4d9b-bd4c-23a463c043c6" />
 
----
+<br><br>
 
+---
 <br><br>
 Ga dan naar http://localhost:8081/ en vul je gebruikersnaam en passwoord in
 Nu ben je op de Mongo Expresss webinterface
 Hier zie je een overzicht van je databases 
-<br><br>
- 
 ---
+<br><br>
 
 <img width="594" height="523" alt="Databanken3" src="https://github.com/user-attachments/assets/b9052c26-ec19-49e0-962a-db5aa476a744" />
 
@@ -108,12 +108,14 @@ Hier zie je een overzicht van je databases
 | Testcommando’s in Mongo shell        | `show dbs`<br>`db.testCollection.insertOne({ naam: "Test", status: "ok" })`<br>`db.testCollection.find()` |
 | Back-up maken (komt in de container)| `docker exec -it mongodb mongodump -u root -p password --out /data/db/backup` |
 | Docker volumes tonen                 | `docker volume ls` |
+---
 <br><br>
  
 ###Containers oplijsten.  
 
 <img width="605" height="87" alt="Databanken4" src="https://github.com/user-attachments/assets/75c9cf4f-5c7b-44d3-b34b-285f01e6aa81" />
 <br><br>
+---
 ###Logs van MongoDB bekijken.
 
 <img width="605" height="283" alt="Databanken5" src="https://github.com/user-attachments/assets/f8755ef2-ed80-4f95-9ad8-ea826a4967e8" />
@@ -122,14 +124,17 @@ Hier zie je een overzicht van je databases
 
 <img width="605" height="348" alt="Databanken6" src="https://github.com/user-attachments/assets/a3353c7a-9d1a-4463-9269-a300ef825292" />
 <br><br>
+---
 ###Testcommando’s in Mongo shell.
 
 <img width="605" height="245" alt="Databanken7" src="https://github.com/user-attachments/assets/48344c4a-cc90-41fc-b5d0-260b5b14d204" />
 <br><br>
+---
 ###Back-up maken (komt in de container).
 
 <img width="605" height="148" alt="Databanken8" src="https://github.com/user-attachments/assets/8eef6702-badf-4179-bacf-f7a326112e8a" />
 <br><br>
+---
 ###Docker volumes tonen.
 
 <img width="605" height="89" alt="Databanken9" src="https://github.com/user-attachments/assets/7548c415-972e-48a8-ac62-a03160fe65b3" />
