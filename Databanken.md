@@ -80,8 +80,7 @@ volumes:
 
 <img width="605" height="299" alt="Databanken" src="https://github.com/user-attachments/assets/fce864f7-9ef3-4cc3-b5f3-6eda3f8a6b99" />
 
-
-<img width="605" height="692" alt="CMS9" src="https://github.com/user-attachments/assets/03207a49-3089-46b3-89a6-d795c806db48" />
+<img width="605" height="98" alt="Databanken2" src="https://github.com/user-attachments/assets/37fd2dfe-a0c6-4d9b-bd4c-23a463c043c6" />
 
 
 Ga dan naar http://localhost:8081/ en vul je gebruikersnaam en passwoord in
