@@ -32,6 +32,9 @@ COPY . .
 EXPOSE 3000
 CMD ["npm", "start"]
 ```
+<br><br>
+<img width="605" height="191" alt="ci-cd" src="https://github.com/user-attachments/assets/604e0558-9d77-4a1d-ba7b-02ac5830d072" />
+
 
 Maak een bestand app.js
 Zet de volgende inhoud in app.js:
@@ -118,4 +121,7 @@ jobs:
           IMAGE_ID=ghcr.io/${{ github.repository_owner }}/it-landscape
           IMAGE_ID=$(echo $IMAGE_ID | tr '[:upper:]' '[:lower:]')
           docker push $IMAGE_ID:latest
+```
+<br><br>
+<img width="524" height="269" alt="ci-cd2" src="https://github.com/user-attachments/assets/4b73f328-d1b7-4fd1-88d3-660509814b2f" />
 
