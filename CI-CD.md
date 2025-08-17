@@ -37,14 +37,18 @@ CMD ["npm", "start"]
 ---
 
 ## Workflow toevoegen
+
 ### Stappen:
 
-1. Ga in je repo naar Add file → Create new file.
+1. Ga in je repository naar **Add file → Create new file**.
 
-2. Vul als bestandsnaam in: .github/workflows/docker-image.yml.
+2. Vul als bestandsnaam in:  
+   `.github/workflows/docker-image.yml`.
 
 3. Plak de onderstaande workflow erin en commit:
-```name: Publish Docker image
+
+```yaml
+name: Publish Docker image
 
 on:
   push:
@@ -84,3 +88,4 @@ jobs:
           IMAGE_ID=ghcr.io/${{ github.repository_owner }}/it-landscape
           IMAGE_ID=$(echo $IMAGE_ID | tr '[:upper:]' '[:lower:]')
           docker push $IMAGE_ID:latest
+
