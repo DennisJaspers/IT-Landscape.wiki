@@ -82,11 +82,11 @@ volumes:
 
 <img width="605" height="98" alt="Databanken2" src="https://github.com/user-attachments/assets/37fd2dfe-a0c6-4d9b-bd4c-23a463c043c6" />
 
-
+<br><br>
 Ga dan naar http://localhost:8081/ en vul je gebruikersnaam en passwoord in
 Nu ben je op de Mongo Expresss webinterface
 Hier zie je een overzicht van je databases 
-
+<br><br>
  
 <img width="594" height="523" alt="Databanken3" src="https://github.com/user-attachments/assets/b9052c26-ec19-49e0-962a-db5aa476a744" />
 
