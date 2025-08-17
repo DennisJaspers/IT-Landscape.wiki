@@ -18,7 +18,9 @@ Docker is een open-source platform waarmee ontwikkelaars applicaties kunnen bouw
 - Open het gedownloade `.exe`-bestand
 - Klik op *Next*
 - Open Docker Desktop
-- Sign in met je account of maak een account aan
+- Sig
+<img width="706" height="389" alt="Docker" src="https://github.com/user-attachments/assets/ebcc5261-4256-4de7-b1fd-7606d04198f5" />
+n in met je account of maak een account aan
 
 ---
 
