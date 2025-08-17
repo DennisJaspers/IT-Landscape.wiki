@@ -110,7 +110,7 @@ Hier zie je een overzicht van je databases
 | Docker volumes tonen                 | `docker volume ls` |
 ---
 <br><br>
- 
+ ---
 ###Containers oplijsten.  
 
 <img width="605" height="87" alt="Databanken4" src="https://github.com/user-attachments/assets/75c9cf4f-5c7b-44d3-b34b-285f01e6aa81" />
@@ -120,6 +120,7 @@ Hier zie je een overzicht van je databases
 
 <img width="605" height="283" alt="Databanken5" src="https://github.com/user-attachments/assets/f8755ef2-ed80-4f95-9ad8-ea826a4967e8" />
 <br><br>
+---
 ###Mongo shell openen. 
 
 <img width="605" height="348" alt="Databanken6" src="https://github.com/user-attachments/assets/a3353c7a-9d1a-4463-9269-a300ef825292" />
@@ -139,6 +140,7 @@ Hier zie je een overzicht van je databases
 
 <img width="605" height="89" alt="Databanken9" src="https://github.com/user-attachments/assets/7548c415-972e-48a8-ac62-a03160fe65b3" />
 
+---
 
 
 
